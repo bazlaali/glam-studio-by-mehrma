@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# After you know your domain, run: python3 set-domain.py yourdomain.com
-# (it adds the Sitemap line here and creates sitemap.xml)
+Sitemap: https://glam-studio-by-mehrma.pages.dev/sitemap.xml
